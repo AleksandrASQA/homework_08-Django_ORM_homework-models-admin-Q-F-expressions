@@ -1,5 +1,4 @@
-from store.models import Category, Product, Tag
-from django.db.models import Q, F
+from store.models import Category, Product
 from decimal import Decimal
 
 # Создание категорий
