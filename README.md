@@ -38,7 +38,7 @@ python manage.py migrate
    python manage.py seed_store
 Использует get_or_create для идемпотентности (можно запускать многократно без дублирования).
 
-2) seed_data.py — простой скрипт для быстрого запуска через shell:
+2) seed_data.py — простой скрипт для быстрого запуска через cmd:
   python manage.py shell < seed_data.py
 Демонстрирует базовый CRUD и работу с ORM (Q, F, фильтрация, сортировка).
 
